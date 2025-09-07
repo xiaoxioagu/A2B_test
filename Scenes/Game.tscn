@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://b3i14vqa0ep2o"]
+
+[ext_resource type="Texture2D" uid="uid://b0mv7jj5xatej" path="res://AssetBundle/Sprites/1280X1280.PNG" id="1_iukft"]
+[ext_resource type="PackedScene" uid="uid://d4lxhuma7u4" path="res://Scenes/player.tscn" id="2_gl6un"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(577.5, 323)
+scale = Vector2(0.902344, 1.00935)
+texture = ExtResource("1_iukft")
+metadata/_edit_lock_ = true
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+metadata/_edit_lock_ = true
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_gl6un")]
+position = Vector2(584, 425)
