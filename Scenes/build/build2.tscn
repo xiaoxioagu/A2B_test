@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://cbo03kqefabg8"]
+
+[ext_resource type="Texture2D" uid="uid://gkqw5yr36ff0" path="res://AssetBundle/Sprites/download_pic_build/build_in.png" id="1_dsh0t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mjgaf"]
+size = Vector2(6, 6.25)
+
+[node name="build2" type="Node2D"]
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+position = Vector2(0, 3.8147e-06)
+scale = Vector2(0.104423, 0.113909)
+texture = ExtResource("1_dsh0t")
+metadata/_edit_lock_ = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(-156, -175)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(156, 174.875)
+shape = SubResource("RectangleShape2D_mjgaf")
+metadata/_edit_lock_ = true

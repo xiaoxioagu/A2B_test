@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://xdvgt6bpg5j1"]
+
+[ext_resource type="Texture2D" uid="uid://cug683hlr3nkk" path="res://AssetBundle/Sprites/download_pic_build/build_circle.png" id="1_vehbr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_upeda"]
+radius = 3.0026
+
+[node name="build3" type="Node2D"]
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+position = Vector2(0, 3.8147e-06)
+scale = Vector2(0.104423, 0.113909)
+texture = ExtResource("1_vehbr")
+metadata/_edit_lock_ = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(-156, -175)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(156, 174.875)
+shape = SubResource("CircleShape2D_upeda")
+metadata/_edit_lock_ = true
